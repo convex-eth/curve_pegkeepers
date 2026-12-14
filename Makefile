@@ -7,7 +7,7 @@ V3_RELEASE_EVIDENCE_COMMIT := c3a07b66517d91430c0b739f86e4b7c921d9510f
 
 setup:
 	$(PYTHON) -m venv $(VENV)
-	$(VENV)/bin/python -m pip install -r requirements.txt
+	$(VENV)/bin/python -m pip install -v -r requirements.txt
 	git submodule update --init --recursive
 
 build:
